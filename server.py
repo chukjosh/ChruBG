@@ -3,6 +3,11 @@ import os
 import sys
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 PROJECT_ROOT_DIRECTORY = os.path.dirname(os.path.abspath(__file__))
 PUBLIC_DIRECTORY = os.path.join(PROJECT_ROOT_DIRECTORY, "public")
 API_PATH = "/api/remove_background"
